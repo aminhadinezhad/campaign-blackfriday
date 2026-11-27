@@ -48,8 +48,8 @@
   --white: #ffffff;
   /* 1px on a 1440px screen and wider; smaller below, so 686u always fits with 12px each side */
   --u: min(1px, calc((100vw - 24px) / 686));
-  /* the room between two sections: 44px on a phone, growing to 72px on a computer */
-  --gap: clamp(44px, calc(3.5vw + 28px), 72px);
+  /* the room between two sections: 32px on a phone, growing to 56px on a computer */
+  --gap: clamp(32px, calc(2.5vw + 22px), 56px);
 }
 
 *,
